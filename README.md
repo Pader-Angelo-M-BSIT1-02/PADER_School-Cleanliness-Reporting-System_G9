@@ -1,0 +1,2 @@
+# PADER_School-Cleanliness-Reporting-System_G9
+USE STUDENT FOR THE REPORTING DIRTY AREA
